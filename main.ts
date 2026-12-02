@@ -1,1 +1,1 @@
-import f from"fs";let n=BigInt("0x"+f.readFileSync("/bot/d","hex")),t="",j=101,c;while(n)c=n%19n,n/=19n,c>17n?(c="/output/i0"+(""+j++).slice(1),f.mkdirSync(c),f.writeFileSync(c+"/solution.txt",t),t=""):t+="URFDLB"[c/3n]+" 2'"[c%3n]+" "
+f=require("fs");n=BigInt("0x"+f.readFileSync("/bot/d","hex"));for(j=1;n;n/=19n)(c=n%19n)>17?(p="output/i0"+("0"+j++).slice(-2),f.mkdirSync(p)):f.appendFileSync(p+"/solution.txt","URFDLB"[c/3n]+" 2'"[c%3n]+" ")
